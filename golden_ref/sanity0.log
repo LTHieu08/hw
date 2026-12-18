@@ -1,0 +1,80 @@
+xrun(64): 25.03-s001: (c) Copyright 1995-2025 Cadence Design Systems, Inc.
+TOOL:	xrun(64)	25.03-s001: Started on Dec 11, 2026 at 21:17:29 EST
+xrun
+	-R
+	-l sanity0.log
+	+continue_on_fail
+	-covoverwrite
+	-covtest sanity0
+
+   User defined plus("+") options:
+	+continue_on_fail
+
+DEFINE std       ./STD
+|
+xmsim: *W,DLCPTH (/home/tools/cadence/installs/XCELIUM25.03.001/tools/inca/files/cdsvhdl.lib,1): cds.lib Invalid path '/home/tools/cadence/installs/XCELIUM25.03.001/tools/inca/files/STD' (cds.lib command ignored).
+DEFINE synopsys  ./SYNOPSYS
+|
+xmsim: *W,DLCPTH (/home/tools/cadence/installs/XCELIUM25.03.001/tools/inca/files/cdsvhdl.lib,2): cds.lib Invalid path '/home/tools/cadence/installs/XCELIUM25.03.001/tools/inca/files/SYNOPSYS' (cds.lib command ignored).
+DEFINE ieee      ./IEEE
+|
+xmsim: *W,DLCPTH (/home/tools/cadence/installs/XCELIUM25.03.001/tools/inca/files/cdsvhdl.lib,3): cds.lib Invalid path '/home/tools/cadence/installs/XCELIUM25.03.001/tools/inca/files/IEEE' (cds.lib command ignored).
+DEFINE ambit     ./AMBIT
+|
+xmsim: *W,DLCPTH (/home/tools/cadence/installs/XCELIUM25.03.001/tools/inca/files/cdsvhdl.lib,4): cds.lib Invalid path '/home/tools/cadence/installs/XCELIUM25.03.001/tools/inca/files/AMBIT' (cds.lib command ignored).
+DEFINE vital_memory ./VITAL_MEMORY
+|
+xmsim: *W,DLCPTH (/home/tools/cadence/installs/XCELIUM25.03.001/tools/inca/files/cdsvhdl.lib,5): cds.lib Invalid path '/home/tools/cadence/installs/XCELIUM25.03.001/tools/inca/files/VITAL_MEMORY' (cds.lib command ignored).
+DEFINE ncutils ./NCUTILS
+|
+xmsim: *W,DLCPTH (/home/tools/cadence/installs/XCELIUM25.03.001/tools/inca/files/cdsvhdl.lib,6): cds.lib Invalid path '/home/tools/cadence/installs/XCELIUM25.03.001/tools/inca/files/NCUTILS' (cds.lib command ignored).
+DEFINE ncinternal ./NCINTERNAL
+|
+xmsim: *W,DLCPTH (/home/tools/cadence/installs/XCELIUM25.03.001/tools/inca/files/cdsvhdl.lib,7): cds.lib Invalid path '/home/tools/cadence/installs/XCELIUM25.03.001/tools/inca/files/NCINTERNAL' (cds.lib command ignored).
+DEFINE ncmodels ./NCMODELS
+|
+xmsim: *W,DLCPTH (/home/tools/cadence/installs/XCELIUM25.03.001/tools/inca/files/cdsvhdl.lib,8): cds.lib Invalid path '/home/tools/cadence/installs/XCELIUM25.03.001/tools/inca/files/NCMODELS' (cds.lib command ignored).
+DEFINE xmutils ./XMUTILS
+|
+xmsim: *W,DLCPTH (/home/tools/cadence/installs/XCELIUM25.03.001/tools/inca/files/cdsvhdl.lib,9): cds.lib Invalid path '/home/tools/cadence/installs/XCELIUM25.03.001/tools/inca/files/XMUTILS' (cds.lib command ignored).
+DEFINE xminternal ./XMINTERNAL
+|
+xmsim: *W,DLCPTH (/home/tools/cadence/installs/XCELIUM25.03.001/tools/inca/files/cdsvhdl.lib,10): cds.lib Invalid path '/home/tools/cadence/installs/XCELIUM25.03.001/tools/inca/files/XMINTERNAL' (cds.lib command ignored).
+DEFINE xmmodels ./XMMODELS
+|
+xmsim: *W,DLCPTH (/home/tools/cadence/installs/XCELIUM25.03.001/tools/inca/files/cdsvhdl.lib,11): cds.lib Invalid path '/home/tools/cadence/installs/XCELIUM25.03.001/tools/inca/files/XMMODELS' (cds.lib command ignored).
+DEFINE cds_assertions ./CDS_ASSERTIONS
+|
+xmsim: *W,DLCPTH (/home/tools/cadence/installs/XCELIUM25.03.001/tools/inca/files/cdsvhdl.lib,12): cds.lib Invalid path '/home/tools/cadence/installs/XCELIUM25.03.001/tools/inca/files/CDS_ASSERTIONS' (cds.lib command ignored).
+DEFINE cds_inhconn ./CDS_INHCONN
+|
+xmsim: *W,DLCPTH (/home/tools/cadence/installs/XCELIUM25.03.001/tools/inca/files/cdsvhdl.lib,13): cds.lib Invalid path '/home/tools/cadence/installs/XCELIUM25.03.001/tools/inca/files/CDS_INHCONN' (cds.lib command ignored).
+DEFINE cds_spicelib ./CDS_SPICELIB
+|
+xmsim: *W,DLCPTH (/home/tools/cadence/installs/XCELIUM25.03.001/tools/inca/files/cdsvhdl.lib,14): cds.lib Invalid path '/home/tools/cadence/installs/XCELIUM25.03.001/tools/inca/files/CDS_SPICELIB' (cds.lib command ignored).
+DEFINE cds_amsfunctions ./CDS_AMSFUNCTIONS
+|
+xmsim: *W,DLCPTH (/home/tools/cadence/installs/XCELIUM25.03.001/tools/inca/files/cdsvhdl.lib,15): cds.lib Invalid path '/home/tools/cadence/installs/XCELIUM25.03.001/tools/inca/files/CDS_AMSFUNCTIONS' (cds.lib command ignored).
+Loading snapshot worklib.top:v .................... Done
+xcelium> source /home/tools/cadence/installs/XCELIUM25.03.001/tools/xcelium/files/xmsimrc
+xcelium> run
+10570.00ns MSEQ: read_cmd address 0xffff100b with data 0x00000000 and mask 0xffffffe0 (command 4294967292)
+11370.00ns MSEQ: Read (command 4294967292) matched (addr: 0xffff100b, received data: 0x00000000, expected data: 0x00000000.
+11450.00ns MSEQ: write_cmd address 0xffff100b with data 0xf0a5a500 (command 4294967293)
+12250.00ns MSEQ: Write (command 4294967293) completed (addr: 0xffff100b, data: 0xf0a5a500.
+12330.00ns MSEQ: read_cmd address 0xffff100b with data 0xf0a5a500 and mask 0xffffffe0 (command 4294967294)
+13130.00ns MSEQ: Read (command 4294967294) matched (addr: 0xffff100b, received data: 0xf0a5a500, expected data: 0xf0a5a500.
+Simulation complete via $finish(1) at time 13670 NS + 0
+../synth_tb/csb_master_seq.v:274          $finish; //spyglass disable W213
+xcelium> exit
+
+coverage setup:
+  workdir  :  ./cov_work
+  dutinst  :  top.nvdla_top(NV_nvdla)
+  scope    :  scope
+  testname :  sanity0
+
+coverage files:
+  model(design data) :  ./cov_work/scope/icc_4fd87ccc_00000000.ucm
+  data               :  ./cov_work/scope/sanity0/icc_4fd87ccc_00000000.ucd
+TOOL:	xrun(64)	25.03-s001: Exiting on Dec 11, 2026 at 21:17:47 EST  (total: 00:00:18)

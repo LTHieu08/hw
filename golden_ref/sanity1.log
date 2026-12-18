@@ -1,0 +1,370 @@
+xrun(64): 25.03-s001: (c) Copyright 1995-2025 Cadence Design Systems, Inc.
+TOOL:	xrun(64)	25.03-s001: Started on Dec 11, 2026 at 22:03:28 EST
+xrun
+	-R
+	-l sanity1.log
+	+continue_on_fail
+	-covoverwrite
+	-covtest sanity1
+
+   User defined plus("+") options:
+	+continue_on_fail
+
+DEFINE std       ./STD
+|
+xmsim: *W,DLCPTH (/home/tools/cadence/installs/XCELIUM25.03.001/tools/inca/files/cdsvhdl.lib,1): cds.lib Invalid path '/home/tools/cadence/installs/XCELIUM25.03.001/tools/inca/files/STD' (cds.lib command ignored).
+DEFINE synopsys  ./SYNOPSYS
+|
+xmsim: *W,DLCPTH (/home/tools/cadence/installs/XCELIUM25.03.001/tools/inca/files/cdsvhdl.lib,2): cds.lib Invalid path '/home/tools/cadence/installs/XCELIUM25.03.001/tools/inca/files/SYNOPSYS' (cds.lib command ignored).
+DEFINE ieee      ./IEEE
+|
+xmsim: *W,DLCPTH (/home/tools/cadence/installs/XCELIUM25.03.001/tools/inca/files/cdsvhdl.lib,3): cds.lib Invalid path '/home/tools/cadence/installs/XCELIUM25.03.001/tools/inca/files/IEEE' (cds.lib command ignored).
+DEFINE ambit     ./AMBIT
+|
+xmsim: *W,DLCPTH (/home/tools/cadence/installs/XCELIUM25.03.001/tools/inca/files/cdsvhdl.lib,4): cds.lib Invalid path '/home/tools/cadence/installs/XCELIUM25.03.001/tools/inca/files/AMBIT' (cds.lib command ignored).
+DEFINE vital_memory ./VITAL_MEMORY
+|
+xmsim: *W,DLCPTH (/home/tools/cadence/installs/XCELIUM25.03.001/tools/inca/files/cdsvhdl.lib,5): cds.lib Invalid path '/home/tools/cadence/installs/XCELIUM25.03.001/tools/inca/files/VITAL_MEMORY' (cds.lib command ignored).
+DEFINE ncutils ./NCUTILS
+|
+xmsim: *W,DLCPTH (/home/tools/cadence/installs/XCELIUM25.03.001/tools/inca/files/cdsvhdl.lib,6): cds.lib Invalid path '/home/tools/cadence/installs/XCELIUM25.03.001/tools/inca/files/NCUTILS' (cds.lib command ignored).
+DEFINE ncinternal ./NCINTERNAL
+|
+xmsim: *W,DLCPTH (/home/tools/cadence/installs/XCELIUM25.03.001/tools/inca/files/cdsvhdl.lib,7): cds.lib Invalid path '/home/tools/cadence/installs/XCELIUM25.03.001/tools/inca/files/NCINTERNAL' (cds.lib command ignored).
+DEFINE ncmodels ./NCMODELS
+|
+xmsim: *W,DLCPTH (/home/tools/cadence/installs/XCELIUM25.03.001/tools/inca/files/cdsvhdl.lib,8): cds.lib Invalid path '/home/tools/cadence/installs/XCELIUM25.03.001/tools/inca/files/NCMODELS' (cds.lib command ignored).
+DEFINE xmutils ./XMUTILS
+|
+xmsim: *W,DLCPTH (/home/tools/cadence/installs/XCELIUM25.03.001/tools/inca/files/cdsvhdl.lib,9): cds.lib Invalid path '/home/tools/cadence/installs/XCELIUM25.03.001/tools/inca/files/XMUTILS' (cds.lib command ignored).
+DEFINE xminternal ./XMINTERNAL
+|
+xmsim: *W,DLCPTH (/home/tools/cadence/installs/XCELIUM25.03.001/tools/inca/files/cdsvhdl.lib,10): cds.lib Invalid path '/home/tools/cadence/installs/XCELIUM25.03.001/tools/inca/files/XMINTERNAL' (cds.lib command ignored).
+DEFINE xmmodels ./XMMODELS
+|
+xmsim: *W,DLCPTH (/home/tools/cadence/installs/XCELIUM25.03.001/tools/inca/files/cdsvhdl.lib,11): cds.lib Invalid path '/home/tools/cadence/installs/XCELIUM25.03.001/tools/inca/files/XMMODELS' (cds.lib command ignored).
+DEFINE cds_assertions ./CDS_ASSERTIONS
+|
+xmsim: *W,DLCPTH (/home/tools/cadence/installs/XCELIUM25.03.001/tools/inca/files/cdsvhdl.lib,12): cds.lib Invalid path '/home/tools/cadence/installs/XCELIUM25.03.001/tools/inca/files/CDS_ASSERTIONS' (cds.lib command ignored).
+DEFINE cds_inhconn ./CDS_INHCONN
+|
+xmsim: *W,DLCPTH (/home/tools/cadence/installs/XCELIUM25.03.001/tools/inca/files/cdsvhdl.lib,13): cds.lib Invalid path '/home/tools/cadence/installs/XCELIUM25.03.001/tools/inca/files/CDS_INHCONN' (cds.lib command ignored).
+DEFINE cds_spicelib ./CDS_SPICELIB
+|
+xmsim: *W,DLCPTH (/home/tools/cadence/installs/XCELIUM25.03.001/tools/inca/files/cdsvhdl.lib,14): cds.lib Invalid path '/home/tools/cadence/installs/XCELIUM25.03.001/tools/inca/files/CDS_SPICELIB' (cds.lib command ignored).
+DEFINE cds_amsfunctions ./CDS_AMSFUNCTIONS
+|
+xmsim: *W,DLCPTH (/home/tools/cadence/installs/XCELIUM25.03.001/tools/inca/files/cdsvhdl.lib,15): cds.lib Invalid path '/home/tools/cadence/installs/XCELIUM25.03.001/tools/inca/files/CDS_AMSFUNCTIONS' (cds.lib command ignored).
+Loading snapshot worklib.top:v .................... Done
+xcelium> source /home/tools/cadence/installs/XCELIUM25.03.001/tools/xcelium/files/xmsimrc
+xcelium> run
+10570.00ns MSEQ: Backdoor mem_load of file                           0.raw2 at address 0x80000000 for length 0x00001000.
+xmsim: *W,RMEMNOF: $readmem error: open failed on file "0.raw2".
+            File: ../synth_tb/csb_master_seq.v, line = 419, pos = 87
+           Scope: top.csb_mseq
+            Time: 10570 NS + 3
+
+10650.00ns MSEQ: write_cmd address 0xffff100b with data 0x00000800 (command 4294967293)
+11450.00ns MSEQ: Write (command 4294967293) completed (addr: 0xffff100b, data: 0x00000800.
+11530.00ns MSEQ: read_cmd address 0xffff100b with data 0x00000800 and mask 0xffffffe0 (command 4294967294)
+12330.00ns MSEQ: Read (command 4294967294) matched (addr: 0xffff100b, received data: 0x00000800, expected data: 0x00000800.
+12410.00ns MSEQ: write_cmd address 0xffff1008 with data 0x00000100 (command 4294967295)
+13210.00ns MSEQ: Write (command 4294967295) completed (addr: 0xffff1008, data: 0x00000100.
+13290.00ns MSEQ: read_cmd address 0xffff1008 with data 0x00000100 and mask 0xffffffe0 (command 0)
+14090.00ns MSEQ: Read (command 0) matched (addr: 0xffff1008, received data: 0x00000100, expected data: 0x00000100.
+14170.00ns MSEQ: write_cmd address 0xffff100a with data 0x00000800 (command 1)
+14970.00ns MSEQ: Write (command 1) completed (addr: 0xffff100a, data: 0x00000800.
+15050.00ns MSEQ: read_cmd address 0xffff100a with data 0x00000800 and mask 0xffffffe0 (command 2)
+15850.00ns MSEQ: Read (command 2) matched (addr: 0xffff100a, received data: 0x00000800, expected data: 0x00000800.
+15930.00ns MSEQ: write_cmd address 0xffff1007 with data 0x00000100 (command 3)
+16730.00ns MSEQ: Write (command 3) completed (addr: 0xffff1007, data: 0x00000100.
+16810.00ns MSEQ: read_cmd address 0xffff1007 with data 0x00000100 and mask 0xffffffe0 (command 4)
+17610.00ns MSEQ: Read (command 4) matched (addr: 0xffff1007, received data: 0x00000100, expected data: 0x00000100.
+17690.00ns MSEQ: write_cmd address 0xffff1009 with data 0x00000000 (command 5)
+18490.00ns MSEQ: Write (command 5) completed (addr: 0xffff1009, data: 0x00000000.
+18570.00ns MSEQ: read_cmd address 0xffff1009 with data 0x00000000 and mask 0x00ffffff (command 6)
+19370.00ns MSEQ: Read (command 6) matched (addr: 0xffff1009, received data: 0x00000000, expected data: 0x00000000.
+19450.00ns MSEQ: write_cmd address 0xffff1006 with data 0x00000007 (command 7)
+20250.00ns MSEQ: Write (command 7) completed (addr: 0xffff1006, data: 0x00000007.
+20330.00ns MSEQ: read_cmd address 0xffff1006 with data 0x00000007 and mask 0x00ffffff (command 8)
+21130.00ns MSEQ: Read (command 8) matched (addr: 0xffff1006, received data: 0x00000007, expected data: 0x00000007.
+21210.00ns MSEQ: write_cmd address 0xffff1004 with data 0x00000007 (command 9)
+22010.00ns MSEQ: Write (command 9) completed (addr: 0xffff1004, data: 0x00000007.
+22090.00ns MSEQ: read_cmd address 0xffff1004 with data 0x00000007 and mask 0x00001fff (command 10)
+22890.00ns MSEQ: Read (command 10) matched (addr: 0xffff1004, received data: 0x00000007, expected data: 0x00000007.
+22970.00ns MSEQ: write_cmd address 0xffff1005 with data 0x00000003 (command 11)
+23770.00ns MSEQ: Write (command 11) completed (addr: 0xffff1005, data: 0x00000003.
+23850.00ns MSEQ: read_cmd address 0xffff1005 with data 0x00000003 and mask 0x00000003 (command 12)
+24650.00ns MSEQ: Read (command 12) matched (addr: 0xffff1005, received data: 0x00000003, expected data: 0x00000003.
+24730.00ns MSEQ: write_cmd address 0xffff1001 with data 0x00000000 (command 13)
+25530.00ns MSEQ: Write (command 13) completed (addr: 0xffff1001, data: 0x00000000.
+25610.00ns MSEQ: read_cmd address 0xffff1001 with data 0x00000000 and mask 0x000000ff (command 14)
+26410.00ns MSEQ: Read (command 14) matched (addr: 0xffff1001, received data: 0x00000000, expected data: 0x00000000.
+26490.00ns MSEQ: write_cmd address 0xffff1000 with data 0x80000000 (command 15)
+27290.00ns MSEQ: Write (command 15) completed (addr: 0xffff1000, data: 0x80000000.
+27370.00ns MSEQ: read_cmd address 0xffff1000 with data 0x80000000 and mask 0xffffffe0 (command 16)
+28170.00ns MSEQ: Read (command 16) matched (addr: 0xffff1000, received data: 0x80000000, expected data: 0x80000000.
+28250.00ns MSEQ: write_cmd address 0xffff1003 with data 0x00000000 (command 17)
+29050.00ns MSEQ: Write (command 17) completed (addr: 0xffff1003, data: 0x00000000.
+29130.00ns MSEQ: read_cmd address 0xffff1003 with data 0x00000000 and mask 0x000000ff (command 18)
+29930.00ns MSEQ: Read (command 18) matched (addr: 0xffff1003, received data: 0x00000000, expected data: 0x00000000.
+30010.00ns MSEQ: write_cmd address 0xffff1002 with data 0x81000000 (command 19)
+30810.00ns MSEQ: Write (command 19) completed (addr: 0xffff1002, data: 0x81000000.
+30890.00ns MSEQ: read_cmd address 0xffff1002 with data 0x81000000 and mask 0xffffffe0 (command 20)
+31690.00ns MSEQ: Read (command 20) matched (addr: 0xffff1002, received data: 0x81000000, expected data: 0x81000000.
+31770.00ns MSEQ: write_cmd address 0xffff100c with data 0x00000001 (command 21)
+32570.00ns MSEQ: Write (command 21) completed (addr: 0xffff100c, data: 0x00000001.
+32650.00ns MSEQ: read_cmd address 0xffff100c with data 0x00000001 and mask 0x00000001 (command 22)
+33450.00ns MSEQ: Read (command 22) matched (addr: 0xffff100c, received data: 0x00000001, expected data: 0x00000001.
+33530.00ns MSEQ: write_cmd address 0xffff100d with data 0x00000001 (command 23)
+34330.00ns MSEQ: Write (command 23) completed (addr: 0xffff100d, data: 0x00000001.
+34410.00ns MSEQ: read_cmd address 0xffff100d with data 0x00000001 and mask 0x00000001 (command 24)
+AXI_MEM_XACTION: ReadReq: CHANNEL=0 TIME=34410.00ns ARID=0x00000000, ARLEN=0x00000000, ARSIZE=0x00000006 ARADDR=0x0080000000 ARBURST=0x00000001 ARLOCK=0x00000000 ARCACHE=0x00000000 ARPORT=0x00000000
+AXI_MEM_XACTION: ReadReq: CHANNEL=0 TIME=34490.00ns ARID=0x00000000, ARLEN=0x00000000, ARSIZE=0x00000006 ARADDR=0x0080000040 ARBURST=0x00000001 ARLOCK=0x00000000 ARCACHE=0x00000000 ARPORT=0x00000000
+34570.00ns SMEM: Received slave 0 read addr 0x0080000000 len  0 size 6, temp_mem_addr 0x0020000000
+AXI_MEM_XACTION: ReadReq: CHANNEL=0 TIME=34570.00ns ARID=0x00000000, ARLEN=0x00000000, ARSIZE=0x00000006 ARADDR=0x0080000080 ARBURST=0x00000001 ARLOCK=0x00000000 ARCACHE=0x00000000 ARPORT=0x00000000
+34650.00ns SMEM: Received slave 0 read addr 0x0080000040 len  0 size 6, temp_mem_addr 0x0020000010
+AXI_MEM_XACTION: ReadReq: CHANNEL=0 TIME=34650.00ns ARID=0x00000000, ARLEN=0x00000000, ARSIZE=0x00000006 ARADDR=0x00800000c0 ARBURST=0x00000001 ARLOCK=0x00000000 ARCACHE=0x00000000 ARPORT=0x00000000
+34730.00ns SMEM: Received slave 0 read addr 0x0080000080 len  0 size 6, temp_mem_addr 0x0020000020
+AXI_MEM_XACTION: ReadReq: CHANNEL=0 TIME=34730.00ns ARID=0x00000000, ARLEN=0x00000000, ARSIZE=0x00000006 ARADDR=0x0080000100 ARBURST=0x00000001 ARLOCK=0x00000000 ARCACHE=0x00000000 ARPORT=0x00000000
+34810.00ns SMEM: Received slave 0 read addr 0x00800000c0 len  0 size 6, temp_mem_addr 0x0020000030
+AXI_MEM_XACTION: ReadReq: CHANNEL=0 TIME=34810.00ns ARID=0x00000000, ARLEN=0x00000000, ARSIZE=0x00000006 ARADDR=0x0080000140 ARBURST=0x00000001 ARLOCK=0x00000000 ARCACHE=0x00000000 ARPORT=0x00000000
+34890.00ns SMEM: Received slave 0 read addr 0x0080000100 len  0 size 6, temp_mem_addr 0x0020000040
+AXI_MEM_XACTION: ReadReq: CHANNEL=0 TIME=34890.00ns ARID=0x00000000, ARLEN=0x00000000, ARSIZE=0x00000006 ARADDR=0x0080000180 ARBURST=0x00000001 ARLOCK=0x00000000 ARCACHE=0x00000000 ARPORT=0x00000000
+34970.00ns SMEM: Received slave 0 read addr 0x0080000140 len  0 size 6, temp_mem_addr 0x0020000050
+AXI_MEM_XACTION: ReadReq: CHANNEL=0 TIME=34970.00ns ARID=0x00000000, ARLEN=0x00000000, ARSIZE=0x00000006 ARADDR=0x00800001c0 ARBURST=0x00000001 ARLOCK=0x00000000 ARCACHE=0x00000000 ARPORT=0x00000000
+35050.00ns SMEM: Received slave 0 read addr 0x0080000180 len  0 size 6, temp_mem_addr 0x0020000060
+AXI_MEM_XACTION: ReadReq: CHANNEL=0 TIME=35050.00ns ARID=0x00000000, ARLEN=0x00000000, ARSIZE=0x00000006 ARADDR=0x0080000200 ARBURST=0x00000001 ARLOCK=0x00000000 ARCACHE=0x00000000 ARPORT=0x00000000
+35130.00ns SMEM: Received slave 0 read addr 0x00800001c0 len  0 size 6, temp_mem_addr 0x0020000070
+AXI_MEM_XACTION: ReadReq: CHANNEL=0 TIME=35130.00ns ARID=0x00000000, ARLEN=0x00000000, ARSIZE=0x00000006 ARADDR=0x0080000240 ARBURST=0x00000001 ARLOCK=0x00000000 ARCACHE=0x00000000 ARPORT=0x00000000
+35210.00ns MSEQ: Read (command 24) matched (addr: 0xffff100d, received data: 0x00000001, expected data: 0x00000001.
+35210.00ns SMEM: Received slave 0 read addr 0x0080000200 len  0 size 6, temp_mem_addr 0x0020000080
+AXI_MEM_XACTION: ReadReq: CHANNEL=0 TIME=35210.00ns ARID=0x00000000, ARLEN=0x00000000, ARSIZE=0x00000006 ARADDR=0x0080000280 ARBURST=0x00000001 ARLOCK=0x00000000 ARCACHE=0x00000000 ARPORT=0x00000000
+35290.00ns MSEQ: read_cmd address 0xffff0003 with data 0x00000040 and mask 0x00000040 (command 25)
+35290.00ns SMEM: Received slave 0 read addr 0x0080000240 len  0 size 6, temp_mem_addr 0x0020000090
+AXI_MEM_XACTION: ReadReq: CHANNEL=0 TIME=35290.00ns ARID=0x00000000, ARLEN=0x00000000, ARSIZE=0x00000006 ARADDR=0x00800002c0 ARBURST=0x00000001 ARLOCK=0x00000000 ARCACHE=0x00000000 ARPORT=0x00000000
+35370.00ns SMEM: Received slave 0 read addr 0x0080000280 len  0 size 6, temp_mem_addr 0x00200000a0
+AXI_MEM_XACTION: ReadReq: CHANNEL=0 TIME=35370.00ns ARID=0x00000000, ARLEN=0x00000000, ARSIZE=0x00000006 ARADDR=0x0080000300 ARBURST=0x00000001 ARLOCK=0x00000000 ARCACHE=0x00000000 ARPORT=0x00000000
+35450.00ns SMEM: Received slave 0 read addr 0x00800002c0 len  0 size 6, temp_mem_addr 0x00200000b0
+AXI_MEM_XACTION: ReadReq: CHANNEL=0 TIME=35450.00ns ARID=0x00000000, ARLEN=0x00000000, ARSIZE=0x00000006 ARADDR=0x0080000340 ARBURST=0x00000001 ARLOCK=0x00000000 ARCACHE=0x00000000 ARPORT=0x00000000
+35530.00ns SMEM: Received slave 0 read addr 0x0080000300 len  0 size 6, temp_mem_addr 0x00200000c0
+AXI_MEM_XACTION: ReadReq: CHANNEL=0 TIME=35530.00ns ARID=0x00000000, ARLEN=0x00000000, ARSIZE=0x00000006 ARADDR=0x0080000380 ARBURST=0x00000001 ARLOCK=0x00000000 ARCACHE=0x00000000 ARPORT=0x00000000
+35610.00ns SMEM: Received slave 0 read addr 0x0080000340 len  0 size 6, temp_mem_addr 0x00200000d0
+AXI_MEM_XACTION: ReadReq: CHANNEL=0 TIME=35610.00ns ARID=0x00000000, ARLEN=0x00000000, ARSIZE=0x00000006 ARADDR=0x00800003c0 ARBURST=0x00000001 ARLOCK=0x00000000 ARCACHE=0x00000000 ARPORT=0x00000000
+35690.00ns SMEM: Received slave 0 read addr 0x0080000380 len  0 size 6, temp_mem_addr 0x00200000e0
+AXI_MEM_XACTION: ReadReq: CHANNEL=0 TIME=35690.00ns ARID=0x00000000, ARLEN=0x00000000, ARSIZE=0x00000006 ARADDR=0x0080000400 ARBURST=0x00000001 ARLOCK=0x00000000 ARCACHE=0x00000000 ARPORT=0x00000000
+35770.00ns SMEM: Received slave 0 read addr 0x00800003c0 len  0 size 6, temp_mem_addr 0x00200000f0
+AXI_MEM_XACTION: ReadReq: CHANNEL=0 TIME=35770.00ns ARID=0x00000000, ARLEN=0x00000000, ARSIZE=0x00000006 ARADDR=0x0080000440 ARBURST=0x00000001 ARLOCK=0x00000000 ARCACHE=0x00000000 ARPORT=0x00000000
+35850.00ns SMEM: Received slave 0 read addr 0x0080000400 len  0 size 6, temp_mem_addr 0x0020000100
+AXI_MEM_XACTION: ReadReq: CHANNEL=0 TIME=35850.00ns ARID=0x00000000, ARLEN=0x00000000, ARSIZE=0x00000006 ARADDR=0x0080000480 ARBURST=0x00000001 ARLOCK=0x00000000 ARCACHE=0x00000000 ARPORT=0x00000000
+35930.00ns SMEM: Received slave 0 read addr 0x0080000440 len  0 size 6, temp_mem_addr 0x0020000110
+AXI_MEM_XACTION: ReadReq: CHANNEL=0 TIME=35930.00ns ARID=0x00000000, ARLEN=0x00000000, ARSIZE=0x00000006 ARADDR=0x00800004c0 ARBURST=0x00000001 ARLOCK=0x00000000 ARCACHE=0x00000000 ARPORT=0x00000000
+36010.00ns SMEM: Received slave 0 read addr 0x0080000480 len  0 size 6, temp_mem_addr 0x0020000120
+AXI_MEM_XACTION: ReadReq: CHANNEL=0 TIME=36010.00ns ARID=0x00000000, ARLEN=0x00000000, ARSIZE=0x00000006 ARADDR=0x0080000500 ARBURST=0x00000001 ARLOCK=0x00000000 ARCACHE=0x00000000 ARPORT=0x00000000
+36090.00ns MSEQ: Read mismatched, retrying (addr: 0xffff0003, received data:  0x00000000, expected data: 0x00000040.
+36090.00ns SMEM: Received slave 0 read addr 0x00800004c0 len  0 size 6, temp_mem_addr 0x0020000130
+AXI_MEM_XACTION: ReadReq: CHANNEL=0 TIME=36090.00ns ARID=0x00000000, ARLEN=0x00000000, ARSIZE=0x00000006 ARADDR=0x0080000540 ARBURST=0x00000001 ARLOCK=0x00000000 ARCACHE=0x00000000 ARPORT=0x00000000
+36170.00ns MSEQ: Retrying read at 0xffff0003 (returned 0x00000000, expected 0x00000040)...
+36170.00ns SMEM: Received slave 0 read addr 0x0080000500 len  0 size 6, temp_mem_addr 0x0020000140
+AXI_MEM_XACTION: ReadReq: CHANNEL=0 TIME=36170.00ns ARID=0x00000000, ARLEN=0x00000000, ARSIZE=0x00000006 ARADDR=0x0080000580 ARBURST=0x00000001 ARLOCK=0x00000000 ARCACHE=0x00000000 ARPORT=0x00000000
+36250.00ns SMEM: Received slave 0 read addr 0x0080000540 len  0 size 6, temp_mem_addr 0x0020000150
+AXI_MEM_XACTION: ReadReq: CHANNEL=0 TIME=36250.00ns ARID=0x00000000, ARLEN=0x00000000, ARSIZE=0x00000006 ARADDR=0x00800005c0 ARBURST=0x00000001 ARLOCK=0x00000000 ARCACHE=0x00000000 ARPORT=0x00000000
+36330.00ns SMEM: Received slave 0 read addr 0x0080000580 len  0 size 6, temp_mem_addr 0x0020000160
+AXI_MEM_XACTION: ReadReq: CHANNEL=0 TIME=36330.00ns ARID=0x00000000, ARLEN=0x00000000, ARSIZE=0x00000006 ARADDR=0x0080000600 ARBURST=0x00000001 ARLOCK=0x00000000 ARCACHE=0x00000000 ARPORT=0x00000000
+36410.00ns SMEM: Received slave 0 read addr 0x00800005c0 len  0 size 6, temp_mem_addr 0x0020000170
+AXI_MEM_XACTION: ReadReq: CHANNEL=0 TIME=36410.00ns ARID=0x00000000, ARLEN=0x00000000, ARSIZE=0x00000006 ARADDR=0x0080000640 ARBURST=0x00000001 ARLOCK=0x00000000 ARCACHE=0x00000000 ARPORT=0x00000000
+36490.00ns SMEM: Received slave 0 read addr 0x0080000600 len  0 size 6, temp_mem_addr 0x0020000180
+AXI_MEM_XACTION: ReadReq: CHANNEL=0 TIME=36490.00ns ARID=0x00000000, ARLEN=0x00000000, ARSIZE=0x00000006 ARADDR=0x0080000680 ARBURST=0x00000001 ARLOCK=0x00000000 ARCACHE=0x00000000 ARPORT=0x00000000
+36570.00ns SMEM: Received slave 0 read addr 0x0080000640 len  0 size 6, temp_mem_addr 0x0020000190
+AXI_MEM_XACTION: ReadReq: CHANNEL=0 TIME=36570.00ns ARID=0x00000000, ARLEN=0x00000000, ARSIZE=0x00000006 ARADDR=0x00800006c0 ARBURST=0x00000001 ARLOCK=0x00000000 ARCACHE=0x00000000 ARPORT=0x00000000
+36650.00ns SMEM: Received slave 0 read addr 0x0080000680 len  0 size 6, temp_mem_addr 0x00200001a0
+AXI_MEM_XACTION: ReadReq: CHANNEL=0 TIME=36650.00ns ARID=0x00000000, ARLEN=0x00000000, ARSIZE=0x00000006 ARADDR=0x0080000700 ARBURST=0x00000001 ARLOCK=0x00000000 ARCACHE=0x00000000 ARPORT=0x00000000
+36730.00ns SMEM: Received slave 0 read addr 0x00800006c0 len  0 size 6, temp_mem_addr 0x00200001b0
+AXI_MEM_XACTION: ReadReq: CHANNEL=0 TIME=36730.00ns ARID=0x00000000, ARLEN=0x00000000, ARSIZE=0x00000006 ARADDR=0x0080000740 ARBURST=0x00000001 ARLOCK=0x00000000 ARCACHE=0x00000000 ARPORT=0x00000000
+36810.00ns SMEM: Received slave 0 read addr 0x0080000700 len  0 size 6, temp_mem_addr 0x00200001c0
+AXI_MEM_XACTION: ReadReq: CHANNEL=0 TIME=36810.00ns ARID=0x00000000, ARLEN=0x00000000, ARSIZE=0x00000006 ARADDR=0x0080000780 ARBURST=0x00000001 ARLOCK=0x00000000 ARCACHE=0x00000000 ARPORT=0x00000000
+36890.00ns SMEM: Received slave 0 read addr 0x0080000740 len  0 size 6, temp_mem_addr 0x00200001d0
+AXI_MEM_XACTION: ReadReq: CHANNEL=0 TIME=36890.00ns ARID=0x00000000, ARLEN=0x00000000, ARSIZE=0x00000006 ARADDR=0x00800007c0 ARBURST=0x00000001 ARLOCK=0x00000000 ARCACHE=0x00000000 ARPORT=0x00000000
+36970.00ns SMEM: Received slave 0 read addr 0x0080000780 len  0 size 6, temp_mem_addr 0x00200001e0
+37050.00ns SMEM: Received slave 0 read addr 0x00800007c0 len  0 size 6, temp_mem_addr 0x00200001f0
+39210.00ns MSEQ: Read mismatched, retrying (addr: 0xffff0003, received data:  0x00000000, expected data: 0x00000040.
+39290.00ns MSEQ: Retrying read at 0xffff0003 (returned 0x00000000, expected 0x00000040)...
+41450.00ns SMEM: Slave 0 read address 0x0080000000 (mem address 0x0000000000000000) data 0xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx
+41530.00ns SMEM: Slave 0 read address 0x0080000040 (mem address 0x0000000000000010) data 0xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx
+AXI_MEM_XACTION: ReadResp: CHANNEL=0 START_TIME=0.00ns END_TIME=41570.00ns RID=0x00000000 RDATA=0xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx LATENCY=0.00ns LEN=x
+41610.00ns SMEM: Slave 0 read address 0x0080000080 (mem address 0x0000000000000020) data 0xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx
+AXI_MEM_XACTION: ReadResp: CHANNEL=0 START_TIME=0.00ns END_TIME=41650.00ns RID=0x00000000 RDATA=0xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx LATENCY=0.00ns LEN=x
+41690.00ns SMEM: Slave 0 read address 0x00800000c0 (mem address 0x0000000000000030) data 0xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx
+AXI_MEM_XACTION: ReadResp: CHANNEL=0 START_TIME=0.00ns END_TIME=41730.00ns RID=0x00000000 RDATA=0xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx LATENCY=0.00ns LEN=x
+41770.00ns SMEM: Slave 0 read address 0x0080000100 (mem address 0x0000000000000040) data 0xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx
+AXI_MEM_XACTION: ReadResp: CHANNEL=0 START_TIME=0.00ns END_TIME=41810.00ns RID=0x00000000 RDATA=0xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx LATENCY=0.00ns LEN=x
+41850.00ns SMEM: Slave 0 read address 0x0080000140 (mem address 0x0000000000000050) data 0xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx
+AXI_MEM_XACTION: ReadResp: CHANNEL=0 START_TIME=0.00ns END_TIME=41890.00ns RID=0x00000000 RDATA=0xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx LATENCY=0.00ns LEN=x
+41930.00ns SMEM: Slave 0 read address 0x0080000180 (mem address 0x0000000000000060) data 0xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx
+AXI_MEM_XACTION: ReadResp: CHANNEL=0 START_TIME=0.00ns END_TIME=41970.00ns RID=0x00000000 RDATA=0xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx LATENCY=0.00ns LEN=x
+42010.00ns SMEM: Slave 0 read address 0x00800001c0 (mem address 0x0000000000000070) data 0xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx
+AXI_MEM_XACTION: ReadResp: CHANNEL=0 START_TIME=0.00ns END_TIME=42050.00ns RID=0x00000000 RDATA=0xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx LATENCY=0.00ns LEN=x
+42090.00ns SMEM: Slave 0 read address 0x0080000200 (mem address 0x0000000000000080) data 0xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx
+AXI_MEM_XACTION: ReadResp: CHANNEL=0 START_TIME=0.00ns END_TIME=42130.00ns RID=0x00000000 RDATA=0xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx LATENCY=0.00ns LEN=x
+42170.00ns SMEM: Slave 0 read address 0x0080000240 (mem address 0x0000000000000090) data 0xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx
+AXI_MEM_XACTION: ReadResp: CHANNEL=0 START_TIME=0.00ns END_TIME=42210.00ns RID=0x00000000 RDATA=0xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx LATENCY=0.00ns LEN=x
+42250.00ns SMEM: Slave 0 read address 0x0080000280 (mem address 0x00000000000000a0) data 0xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx
+AXI_MEM_XACTION: ReadResp: CHANNEL=0 START_TIME=0.00ns END_TIME=42290.00ns RID=0x00000000 RDATA=0xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx LATENCY=0.00ns LEN=x
+42330.00ns MSEQ: Read mismatched, retrying (addr: 0xffff0003, received data:  0x00000000, expected data: 0x00000040.
+42330.00ns SMEM: Slave 0 read address 0x00800002c0 (mem address 0x00000000000000b0) data 0xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx
+AXI_MEM_XACTION: ReadResp: CHANNEL=0 START_TIME=0.00ns END_TIME=42370.00ns RID=0x00000000 RDATA=0xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx LATENCY=0.00ns LEN=x
+42410.00ns MSEQ: Retrying read at 0xffff0003 (returned 0x00000000, expected 0x00000040)...
+42410.00ns SMEM: Slave 0 read address 0x0080000300 (mem address 0x00000000000000c0) data 0xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx
+AXI_MEM_XACTION: ReadResp: CHANNEL=0 START_TIME=0.00ns END_TIME=42450.00ns RID=0x00000000 RDATA=0xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx LATENCY=0.00ns LEN=x
+42490.00ns SMEM: Slave 0 read address 0x0080000340 (mem address 0x00000000000000d0) data 0xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx
+AXI_MEM_XACTION: ReadResp: CHANNEL=0 START_TIME=0.00ns END_TIME=42530.00ns RID=0x00000000 RDATA=0xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx LATENCY=0.00ns LEN=x
+42570.00ns SMEM: Slave 0 read address 0x0080000380 (mem address 0x00000000000000e0) data 0xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx
+AXI_MEM_XACTION: ReadResp: CHANNEL=0 START_TIME=0.00ns END_TIME=42610.00ns RID=0x00000000 RDATA=0xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx LATENCY=0.00ns LEN=x
+42650.00ns SMEM: Received slave 0 write addr 0x0081000000 mask 0xffffffffffffffff data 0xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx
+42650.00ns SMEM: Slave 0 read address 0x00800003c0 (mem address 0x00000000000000f0) data 0xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx
+AXI_MEM_XACTION: ReadResp: CHANNEL=0 START_TIME=0.00ns END_TIME=42690.00ns RID=0x00000000 RDATA=0xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx LATENCY=0.00ns LEN=x
+42730.00ns SMEM: Slave 0 read address 0x0080000400 (mem address 0x0000000000000100) data 0xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx
+42770.00ns SMEM: Received slave 0 write addr 0x0081000040 mask 0xffffffffffffffff data 0xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx
+AXI_MEM_XACTION: ReadResp: CHANNEL=0 START_TIME=0.00ns END_TIME=42770.00ns RID=0x00000000 RDATA=0xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx LATENCY=0.00ns LEN=x
+42810.00ns SMEM: Slave 0 read address 0x0080000440 (mem address 0x0000000000000110) data 0xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx
+AXI_MEM_XACTION: ReadResp: CHANNEL=0 START_TIME=0.00ns END_TIME=42850.00ns RID=0x00000000 RDATA=0xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx LATENCY=0.00ns LEN=x
+42890.00ns SMEM: Received slave 0 write addr 0x0081000080 mask 0xffffffffffffffff data 0xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx
+42890.00ns SMEM: Slave 0 read address 0x0080000480 (mem address 0x0000000000000120) data 0xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx
+AXI_MEM_XACTION: ReadResp: CHANNEL=0 START_TIME=0.00ns END_TIME=42930.00ns RID=0x00000000 RDATA=0xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx LATENCY=0.00ns LEN=x
+42970.00ns SMEM: Slave 0 read address 0x00800004c0 (mem address 0x0000000000000130) data 0xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx
+43010.00ns SMEM: Received slave 0 write addr 0x00810000c0 mask 0xffffffffffffffff data 0xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx
+AXI_MEM_XACTION: ReadResp: CHANNEL=0 START_TIME=0.00ns END_TIME=43010.00ns RID=0x00000000 RDATA=0xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx LATENCY=0.00ns LEN=x
+43050.00ns SMEM: Slave 0 read address 0x0080000500 (mem address 0x0000000000000140) data 0xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx
+AXI_MEM_XACTION: ReadResp: CHANNEL=0 START_TIME=0.00ns END_TIME=43090.00ns RID=0x00000000 RDATA=0xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx LATENCY=0.00ns LEN=x
+43130.00ns SMEM: Received slave 0 write addr 0x0081000100 mask 0xffffffffffffffff data 0xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx
+43130.00ns SMEM: Slave 0 read address 0x0080000540 (mem address 0x0000000000000150) data 0xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx
+AXI_MEM_XACTION: ReadResp: CHANNEL=0 START_TIME=0.00ns END_TIME=43170.00ns RID=0x00000000 RDATA=0xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx LATENCY=0.00ns LEN=x
+43210.00ns SMEM: Slave 0 read address 0x0080000580 (mem address 0x0000000000000160) data 0xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx
+43250.00ns SMEM: Received slave 0 write addr 0x0081000140 mask 0xffffffffffffffff data 0xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx
+AXI_MEM_XACTION: ReadResp: CHANNEL=0 START_TIME=0.00ns END_TIME=43250.00ns RID=0x00000000 RDATA=0xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx LATENCY=0.00ns LEN=x
+43290.00ns SMEM: Slave 0 read address 0x00800005c0 (mem address 0x0000000000000170) data 0xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx
+AXI_MEM_XACTION: ReadResp: CHANNEL=0 START_TIME=0.00ns END_TIME=43330.00ns RID=0x00000000 RDATA=0xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx LATENCY=0.00ns LEN=x
+43370.00ns SMEM: Received slave 0 write addr 0x0081000180 mask 0xffffffffffffffff data 0xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx
+43370.00ns SMEM: Slave 0 read address 0x0080000600 (mem address 0x0000000000000180) data 0xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx
+AXI_MEM_XACTION: ReadResp: CHANNEL=0 START_TIME=0.00ns END_TIME=43410.00ns RID=0x00000000 RDATA=0xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx LATENCY=0.00ns LEN=x
+43450.00ns SMEM: Slave 0 read address 0x0080000640 (mem address 0x0000000000000190) data 0xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx
+43490.00ns SMEM: Slave wrote address 0x0081000000 data 0xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx
+43490.00ns SMEM: Received slave 0 write addr 0x00810001c0 mask 0xffffffffffffffff data 0xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx
+AXI_MEM_XACTION: ReadResp: CHANNEL=0 START_TIME=0.00ns END_TIME=43490.00ns RID=0x00000000 RDATA=0xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx LATENCY=0.00ns LEN=x
+43530.00ns SMEM: Slave 0 read address 0x0080000680 (mem address 0x00000000000001a0) data 0xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx
+AXI_MEM_XACTION: ReadResp: CHANNEL=0 START_TIME=0.00ns END_TIME=43570.00ns RID=0x00000000 RDATA=0xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx LATENCY=0.00ns LEN=x
+43610.00ns SMEM: Slave wrote address 0x0081000040 data 0xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx
+43610.00ns SMEM: Received slave 0 write addr 0x0081000200 mask 0xffffffffffffffff data 0xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx
+AXI_MEM_XACTION: WriteResp: CHANNEL=0 TIME=43610.00ns LATENCY=1120.00ns BID=0x00000000
+43610.00ns SMEM: Slave 0 read address 0x00800006c0 (mem address 0x00000000000001b0) data 0xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx
+AXI_MEM_XACTION: ReadResp: CHANNEL=0 START_TIME=0.00ns END_TIME=43650.00ns RID=0x00000000 RDATA=0xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx LATENCY=0.00ns LEN=x
+43690.00ns SMEM: Slave 0 read address 0x0080000700 (mem address 0x00000000000001c0) data 0xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx
+43730.00ns SMEM: Slave wrote address 0x0081000080 data 0xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx
+43730.00ns SMEM: Received slave 0 write addr 0x0081000240 mask 0xffffffffffffffff data 0xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx
+AXI_MEM_XACTION: WriteResp: CHANNEL=0 TIME=43730.00ns LATENCY=1200.00ns BID=0x00000000
+AXI_MEM_XACTION: ReadResp: CHANNEL=0 START_TIME=0.00ns END_TIME=43730.00ns RID=0x00000000 RDATA=0xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx LATENCY=0.00ns LEN=x
+43770.00ns SMEM: Slave 0 read address 0x0080000740 (mem address 0x00000000000001d0) data 0xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx
+AXI_MEM_XACTION: ReadResp: CHANNEL=0 START_TIME=0.00ns END_TIME=43810.00ns RID=0x00000000 RDATA=0xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx LATENCY=0.00ns LEN=x
+43850.00ns SMEM: Slave wrote address 0x00810000c0 data 0xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx
+43850.00ns SMEM: Received slave 0 write addr 0x0081000280 mask 0xffffffffffffffff data 0xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx
+AXI_MEM_XACTION: WriteResp: CHANNEL=0 TIME=43850.00ns LATENCY=1280.00ns BID=0x00000000
+43850.00ns SMEM: Slave 0 read address 0x0080000780 (mem address 0x00000000000001e0) data 0xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx
+AXI_MEM_XACTION: ReadResp: CHANNEL=0 START_TIME=0.00ns END_TIME=43890.00ns RID=0x00000000 RDATA=0xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx LATENCY=0.00ns LEN=x
+43930.00ns SMEM: Slave 0 read address 0x00800007c0 (mem address 0x00000000000001f0) data 0xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx
+43970.00ns SMEM: Slave wrote address 0x0081000100 data 0xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx
+43970.00ns SMEM: Received slave 0 write addr 0x00810002c0 mask 0xffffffffffffffff data 0xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx
+AXI_MEM_XACTION: WriteResp: CHANNEL=0 TIME=43970.00ns LATENCY=1360.00ns BID=0x00000000
+AXI_MEM_XACTION: ReadResp: CHANNEL=0 START_TIME=0.00ns END_TIME=43970.00ns RID=0x00000000 RDATA=0xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx LATENCY=0.00ns LEN=x
+AXI_MEM_XACTION: ReadResp: CHANNEL=0 START_TIME=0.00ns END_TIME=44050.00ns RID=0x00000000 RDATA=0xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx LATENCY=0.00ns LEN=x
+44090.00ns SMEM: Slave wrote address 0x0081000140 data 0xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx
+44090.00ns SMEM: Received slave 0 write addr 0x0081000300 mask 0xffffffffffffffff data 0xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx
+AXI_MEM_XACTION: WriteResp: CHANNEL=0 TIME=44090.00ns LATENCY=1280.00ns BID=0x00000000
+44210.00ns SMEM: Slave wrote address 0x0081000180 data 0xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx
+44210.00ns SMEM: Received slave 0 write addr 0x0081000340 mask 0xffffffffffffffff data 0xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx
+AXI_MEM_XACTION: WriteResp: CHANNEL=0 TIME=44210.00ns LATENCY=1360.00ns BID=0x00000000
+44330.00ns SMEM: Slave wrote address 0x00810001c0 data 0xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx
+44330.00ns SMEM: Received slave 0 write addr 0x0081000380 mask 0xffffffffffffffff data 0xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx
+AXI_MEM_XACTION: WriteResp: CHANNEL=0 TIME=44330.00ns LATENCY=1440.00ns BID=0x00000000
+44450.00ns SMEM: Slave wrote address 0x0081000200 data 0xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx
+44450.00ns SMEM: Received slave 0 write addr 0x00810003c0 mask 0xffffffffffffffff data 0xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx
+AXI_MEM_XACTION: WriteResp: CHANNEL=0 TIME=44450.00ns LATENCY=1520.00ns BID=0x00000000
+44570.00ns SMEM: Slave wrote address 0x0081000240 data 0xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx
+44570.00ns SMEM: Received slave 0 write addr 0x0081000400 mask 0xffffffffffffffff data 0xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx
+AXI_MEM_XACTION: WriteResp: CHANNEL=0 TIME=44570.00ns LATENCY=1440.00ns BID=0x00000000
+44690.00ns SMEM: Slave wrote address 0x0081000280 data 0xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx
+44690.00ns SMEM: Received slave 0 write addr 0x0081000440 mask 0xffffffffffffffff data 0xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx
+AXI_MEM_XACTION: WriteResp: CHANNEL=0 TIME=44690.00ns LATENCY=1520.00ns BID=0x00000000
+44810.00ns SMEM: Slave wrote address 0x00810002c0 data 0xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx
+44810.00ns SMEM: Received slave 0 write addr 0x0081000480 mask 0xffffffffffffffff data 0xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx
+AXI_MEM_XACTION: WriteResp: CHANNEL=0 TIME=44810.00ns LATENCY=1600.00ns BID=0x00000000
+44930.00ns SMEM: Slave wrote address 0x0081000300 data 0xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx
+44930.00ns SMEM: Received slave 0 write addr 0x00810004c0 mask 0xffffffffffffffff data 0xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx
+AXI_MEM_XACTION: WriteResp: CHANNEL=0 TIME=44930.00ns LATENCY=1680.00ns BID=0x00000000
+45050.00ns SMEM: Slave wrote address 0x0081000340 data 0xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx
+45050.00ns SMEM: Received slave 0 write addr 0x0081000500 mask 0xffffffffffffffff data 0xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx
+AXI_MEM_XACTION: WriteResp: CHANNEL=0 TIME=45050.00ns LATENCY=1600.00ns BID=0x00000000
+45170.00ns SMEM: Slave wrote address 0x0081000380 data 0xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx
+45170.00ns SMEM: Received slave 0 write addr 0x0081000540 mask 0xffffffffffffffff data 0xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx
+AXI_MEM_XACTION: WriteResp: CHANNEL=0 TIME=45170.00ns LATENCY=1680.00ns BID=0x00000000
+45290.00ns SMEM: Slave wrote address 0x00810003c0 data 0xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx
+45290.00ns SMEM: Received slave 0 write addr 0x0081000580 mask 0xffffffffffffffff data 0xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx
+AXI_MEM_XACTION: WriteResp: CHANNEL=0 TIME=45290.00ns LATENCY=1760.00ns BID=0x00000000
+45410.00ns SMEM: Slave wrote address 0x0081000400 data 0xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx
+45410.00ns SMEM: Received slave 0 write addr 0x00810005c0 mask 0xffffffffffffffff data 0xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx
+AXI_MEM_XACTION: WriteResp: CHANNEL=0 TIME=45410.00ns LATENCY=1840.00ns BID=0x00000000
+45450.00ns MSEQ: Read mismatched, retrying (addr: 0xffff0003, received data:  0x00000000, expected data: 0x00000040.
+45530.00ns SMEM: Slave wrote address 0x0081000440 data 0xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx
+45530.00ns MSEQ: Retrying read at 0xffff0003 (returned 0x00000000, expected 0x00000040)...
+45530.00ns SMEM: Received slave 0 write addr 0x0081000600 mask 0xffffffffffffffff data 0xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx
+AXI_MEM_XACTION: WriteResp: CHANNEL=0 TIME=45530.00ns LATENCY=1760.00ns BID=0x00000000
+45650.00ns SMEM: Slave wrote address 0x0081000480 data 0xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx
+45650.00ns SMEM: Received slave 0 write addr 0x0081000640 mask 0xffffffffffffffff data 0xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx
+AXI_MEM_XACTION: WriteResp: CHANNEL=0 TIME=45650.00ns LATENCY=1840.00ns BID=0x00000000
+45770.00ns SMEM: Slave wrote address 0x00810004c0 data 0xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx
+45770.00ns SMEM: Received slave 0 write addr 0x0081000680 mask 0xffffffffffffffff data 0xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx
+AXI_MEM_XACTION: WriteResp: CHANNEL=0 TIME=45770.00ns LATENCY=1920.00ns BID=0x00000000
+45890.00ns SMEM: Slave wrote address 0x0081000500 data 0xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx
+45890.00ns SMEM: Received slave 0 write addr 0x00810006c0 mask 0xffffffffffffffff data 0xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx
+AXI_MEM_XACTION: WriteResp: CHANNEL=0 TIME=45890.00ns LATENCY=2000.00ns BID=0x00000000
+46010.00ns SMEM: Slave wrote address 0x0081000540 data 0xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx
+46010.00ns SMEM: Received slave 0 write addr 0x0081000700 mask 0xffffffffffffffff data 0xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx
+AXI_MEM_XACTION: WriteResp: CHANNEL=0 TIME=46010.00ns LATENCY=1920.00ns BID=0x00000000
+46130.00ns SMEM: Slave wrote address 0x0081000580 data 0xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx
+46130.00ns SMEM: Received slave 0 write addr 0x0081000740 mask 0xffffffffffffffff data 0xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx
+AXI_MEM_XACTION: WriteResp: CHANNEL=0 TIME=46130.00ns LATENCY=2000.00ns BID=0x00000000
+46250.00ns SMEM: Slave wrote address 0x00810005c0 data 0xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx
+46250.00ns SMEM: Received slave 0 write addr 0x0081000780 mask 0xffffffffffffffff data 0xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx
+AXI_MEM_XACTION: WriteResp: CHANNEL=0 TIME=46250.00ns LATENCY=2080.00ns BID=0x00000000
+46370.00ns SMEM: Slave wrote address 0x0081000600 data 0xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx
+46370.00ns SMEM: Received slave 0 write addr 0x00810007c0 mask 0xffffffffffffffff data 0xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx
+AXI_MEM_XACTION: WriteResp: CHANNEL=0 TIME=46370.00ns LATENCY=2160.00ns BID=0x00000000
+46490.00ns SMEM: Slave wrote address 0x0081000640 data 0xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx
+AXI_MEM_XACTION: WriteResp: CHANNEL=0 TIME=46490.00ns LATENCY=2080.00ns BID=0x00000000
+46610.00ns SMEM: Slave wrote address 0x0081000680 data 0xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx
+AXI_MEM_XACTION: WriteResp: CHANNEL=0 TIME=46610.00ns LATENCY=2160.00ns BID=0x00000000
+46730.00ns SMEM: Slave wrote address 0x00810006c0 data 0xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx
+AXI_MEM_XACTION: WriteResp: CHANNEL=0 TIME=46730.00ns LATENCY=2240.00ns BID=0x00000000
+46850.00ns SMEM: Slave wrote address 0x0081000700 data 0xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx
+AXI_MEM_XACTION: WriteResp: CHANNEL=0 TIME=46850.00ns LATENCY=2320.00ns BID=0x00000000
+46970.00ns SMEM: Slave wrote address 0x0081000740 data 0xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx
+AXI_MEM_XACTION: WriteResp: CHANNEL=0 TIME=46970.00ns LATENCY=2240.00ns BID=0x00000000
+47090.00ns SMEM: Slave wrote address 0x0081000780 data 0xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx
+AXI_MEM_XACTION: WriteResp: CHANNEL=0 TIME=47090.00ns LATENCY=2320.00ns BID=0x00000000
+47210.00ns SMEM: Slave wrote address 0x00810007c0 data 0xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx
+AXI_MEM_XACTION: WriteResp: CHANNEL=0 TIME=47210.00ns LATENCY=2400.00ns BID=0x00000000
+AXI_MEM_XACTION: WriteResp: CHANNEL=0 TIME=47330.00ns LATENCY=2480.00ns BID=0x00000000
+48570.00ns MSEQ: Read (command 25) matched (addr: 0xffff0003, received data: 0x00000040, expected data: 0x00000040.
+Simulation complete via $finish(1) at time 49110 NS + 0
+../synth_tb/csb_master_seq.v:274          $finish; //spyglass disable W213
+xcelium> exit
+
+coverage setup:
+  workdir  :  ./cov_work
+  dutinst  :  top.nvdla_top(NV_nvdla)
+  scope    :  scope
+  testname :  sanity1
+
+coverage files:
+  model(design data) :  ./cov_work/scope/icc_4fd87ccc_00000000.ucm (reused)
+  data               :  ./cov_work/scope/sanity1/icc_4fd87ccc_00000000.ucd
+TOOL:	xrun(64)	25.03-s001: Exiting on Dec 11, 2026 at 22:03:39 EST  (total: 00:00:11)
