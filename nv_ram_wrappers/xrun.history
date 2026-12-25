@@ -1,0 +1,4 @@
+#e1(24Dec2026:05:13:57): source ./xcelium.d/env.d/env.history.24Dec2026_05_13_57
+s1(24Dec2026:05:13:57):  xrun -access +rwc tb_rws_256x512.v nv_ram_rws_256x512.v /home/dkits/FreePDK45/sram/dpram_1rw_1r_128x72/dpram_1rw_1r_128x72.v 
+#e2(24Dec2026:07:32:24): source ./xcelium.d/env.d/env.history.24Dec2026_07_32_24
+s2(24Dec2026:07:32:24):  xrun -access +rwc tb_rws_256x512.v generated/nv_ram_rws_256x512.v /home/dkits/FreePDK45/sram/dpram_1rw_1r_128x72/dpram_1rw_1r_128x72.v 
